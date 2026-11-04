@@ -26,3 +26,6 @@ frontend/.vite/
 
 # Data
 data/students.csv
+
+# File Structure
+/tree.py
