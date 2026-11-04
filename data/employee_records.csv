@@ -1,0 +1,101 @@
+employee_id,full_name,age,department,city,monthly_salary_inr,performance_rating,years_experience
+501,Naina Kapoor,57,Sales,Lucknow,97000,Outstanding,2.0
+502,Saira Gupta,43,Marketing,Delhi,111500,Exceeds Expectations,24.9
+503,Aarav Bhat,40,Support,Bhopal,40000,Exceeds Expectations,8.2
+504,Aditi Iyer,37,Operations,Lucknow,44000,Needs Improvement,5.8
+505,Devansh Khan,27,Operations,Surat,72000,Outstanding,19.9
+506,Diya Chopra,42,Support,Delhi,114000,Exceeds Expectations,9.0
+507,Myra Khan,28,Marketing,Lucknow,116500,Poor,4.6
+508,Aarav Sethi,28,Engineering,Surat,41000,Exceeds Expectations,10.2
+509,Rhea Saxena,23,Finance,,124000,Needs Improvement,7.5
+510,Farhan Sethi,55,Design,Pune,87500,Outstanding,19.9
+511,Mehul Bhat,28,Engineering,Delhi,65000,Exceeds Expectations,6.1
+512,Armaan Chopra,37,Support,Indore,105500,Meets Expectations,17.5
+513,,53,Marketing,Indore,81000,Needs Improvement,
+514,Saira Bose,51,Finance,Jaipur,91000,Exceeds Expectations,5.2
+515,Karan Das,unknown,HR,Chandigarh,118500,Needs Improvement,5.2
+516,Omkar Iyer,42,Engineering,Kochi,38500,Exceeds Expectations,10.6
+517,Mehul Bose,32,Operations,Indore,29500,Outstanding,11.1
+518,Aarav Chopra,43,Operations,Lucknow,98000,Needs Improvement,10.3
+519,Farhan Patel,53,Design,Pune,99500,Outstanding,15.6
+520,Rhea Sethi,33,Engineering,Pune,85000,Needs Improvement,6.1
+521,,,,Bhopal,104000,Outstanding,12.3
+522,Yusuf Sharma,21,Design,Indore,52500,Outstanding,22.6
+523,Vansh Bhat,50,Engineering,Kochi,61000,Meets Expectations,13.5
+524,Myra Saxena,43,Engineering,Bhopal,69500,Outstanding,12.4
+525,Mehul Rao,43,Support,Pune,29500,Poor,0.9
+526,Ishaan Gupta,28,Design,Bhopal,38500,Outstanding,24.9
+527,Armaan Saxena,34,Sales,Jaipur,74500,Needs Improvement,11.4
+528,Noor Bhat,48,Support,Surat,65000,Meets Expectations,1.2
+529,Mehul Das,55,Finance,Nagpur,51500,Needs Improvement,18.8
+530,Prisha Das,47,Engineering,Delhi,45000,Outstanding,8.2
+531,Omkar Rao,30,Sales,Indore,38500,Poor,2.0
+532,Neil Saxena,43,Engineering,Chandigarh,22500,Poor,23.0
+533,Aditi Bose,24,Marketing,Lucknow,42500,Outstanding,3.8
+534,Ishaan Rao,35,Support,Bhopal,33500,Poor,15.6
+535,Sana Ali,56,HR,Indore,117000,Exceeds Expectations,1.3
+536,Tara Verma,20,Finance,Lucknow,60000,Outstanding,22.4
+537,Leela Singh,41,Operations,Lucknow,71500,Needs Improvement,13.8
+538,Tara Sharma,22,Support,Delhi,49500,Needs Improvement,23.3
+539,Aditi Nair,43,Marketing,Jaipur,-2500,Poor,7.6
+540,Aarav Sharma,58,Sales,Kochi,20000,Exceeds Expectations,22.3
+541,Rehan Bhat,50,Support,Nagpur,81500,Poor,7.1
+542,Mira Verma,50,Support,Kochi,44000,Poor,14.8
+543,Rehan Patel,53,Support,Bhopal,86500,Meets Expectations,0.3
+544,Tara Verma,,Operations,,84500,Poor,7.3
+545,Mira Gupta,51,HR,Bhopal,70500,Poor,1.4
+546,Tara Bose,31,Support,Bhopal,113000,Poor,8.2
+547,Kriti Das,21,Design,Chandigarh,104000,Outstanding,21.6
+548,Devansh Khan,42,Support,Chandigarh,28000,Poor,10.7
+549,Leela Patel,48,Marketing,Nagpur,114000,Outstanding,13.9
+550,Ritvik Sethi,19,Engineering,Lucknow,27000,Meets Expectations,22.9
+551,Ishaan Singh,34,Operations,Lucknow,59000,Outstanding,18.6
+552,Leela Joshi,45,Sales,Pune,42000,Exceeds Expectations,13.5
+553,Vansh Nair,34,Operations,Nagpur,22500,Poor,9.9
+554,Karan Nair,28,Operations,Jaipur,118500,Outstanding,19.6
+555,,48,Sales,,121000,Meets Expectations,12.6
+556,Aditi Bhat,58,Design,Lucknow,83500,Meets Expectations,7.6
+557,Farhan Malik,49,Sales,Indore,56500,Meets Expectations,12.8
+558,Leela Khan,54,Finance,Delhi,113000,Outstanding,11.5
+559,Noor Singh,55,Marketing,Jaipur,67000,Meets Expectations,7.3
+560,Naina Chopra,43,Support,Indore,97500,Poor,12.1
+561,,25,Finance,Lucknow,30500,,16.9
+562,Mira Ali,31,Operations,Kochi,89000,Outstanding,5.6
+563,Naina Bose,49,Finance,Lucknow,111500,Outstanding,12.2
+564,Diya Ali,24,Marketing,Delhi,104000,Excellent,10.6
+565,Rehan Saxena,26,Engineering,Nagpur,111000,Meets Expectations,15.8
+566,Devansh Rao,39,HR,Nagpur,118500,Meets Expectations,
+567,Myra Singh,50,Finance,Bhopal,122000,Needs Improvement,8.1
+568,Rhea Verma,36,Design,Chandigarh,116500,Outstanding,11.8
+569,Kabir Singh,25,Design,Nagpur,90000,Needs Improvement,21.8
+570,Vansh Chopra,53,Marketing,Indore,63500,Meets Expectations,23.8
+571,Vansh Khan,19,Marketing,Bhopal,50000,Poor,3.9
+572,Anvi Patel,54,Operations,Nagpur,73500,Poor,17.3
+573,Yusuf Saxena,20,Operations,Indore,98000,Exceeds Expectations,16.4
+574,Myra Sethi,22,Finance,Surat,94500,Exceeds Expectations,7.5
+575,Kabir Bhat,,Sales,Chandigarh,,,9.7
+576,Karan Patel,22,HR,Indore,33500,Needs Improvement,25.0
+577,Noor Sharma,22,Design,Delhi,28500,Poor,21.8
+578,Anvi Ali,25,Finance,Nagpur,103000,,4.1
+579,Zain Iyer,33,Finance,Pune,31000,Exceeds Expectations,4.8
+580,Sana Joshi,25,Design,Lucknow,57000,Outstanding,many
+581,Rhea Saxena,23,Finance,Bhopal,57000,Poor,11.8
+582,Anvi Sharma,53,Operations,Kochi,33500,Meets Expectations,16.8
+583,Anvi Joshi,45,HR,Pune,111500,Exceeds Expectations,19.1
+584,Zain Ali,31,Sales,Surat,61000,Needs Improvement,13.7
+585,Tara Iyer,49,Marketing,Chandigarh,62500,Needs Improvement,12.8
+586,Kriti Ali,37,HR,Kochi,115000,Outstanding,9.2
+587,Aditi Sethi,35,Design,Kochi,125000,Exceeds Expectations,7.5
+588,Kriti Chopra,28,Sales,Kochi,98500,Meets Expectations,13.1
+589,Karan Singh,57,Engineering,Nagpur,95000,Meets Expectations,14.6
+590,Naina Singh,47,Finance,Pune,49000,Exceeds Expectations,14.3
+591,Armaan Iyer,46,Design,Delhi,83000,Poor,19.8
+592,Aditi Nair,38,Support,Lucknow,22500,Outstanding,12.6
+593,Aditi Patel,35,Engineering,Jaipur,77500,Needs Improvement,
+594,Mira Gupta,27,Finance,Pune,93500,Outstanding,17.3
+595,Karan Rao,36,Sales,Bhopal,21500,Poor,22.1
+596,Neil Kapoor,,HR,Surat,,Meets Expectations,17.1
+597,Yusuf Gupta,21,Finance,Jaipur,51000,Exceeds Expectations,3.8
+598,Mira Singh,36,Support,Kochi,36000,Needs Improvement,11.0
+599,Rehan Singh,29,Engineering,Delhi,27000,Poor,6.3
+600,Tara Kapoor,21,Finance,Delhi,103500,Exceeds Expectations,17.9
